@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        main {
+            padding: 30px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            flex: 1;
+            min-width: 180px;
+        }
+
+        .card h3 {
+            color: #94a3b8;
+        }
+
+        .card p {
+            font-size: 30px;
+            color: #38bdf8;
+        }
+
+        .status {
+            margin-top: 30px;
+            padding: 20px;
+            background: #1e293b;
+            border-radius: 12px;
+        }
+
+        .online {
+            color: #4ade80;
+        }
+
+        button {
+            background: #0284c7;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>DevOps Dashboard</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Servers</a>
+            <a href="#">Containers</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>System Overview</h1>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>CPU Usage</h3>
+                <p>35%</p>
+            </div>
+
+            <div class="card">
+                <h3>RAM Usage</h3>
+                <p>62%</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Containers</h3>
+                <p>4</p>
+            </div>
+
+        </section>
+
+        <section class="status">
+            <h2>Server Status</h2>
+            <h3 class="online">● Online</h3>
+            <p>All systems are running normally.</p>
+            <button>Refresh</button>
+        </section>
+
+    </main>
+
+    <footer>
+        DevOps Dashboard - 2026
+    </footer>
+
+</body>
+</html>
+

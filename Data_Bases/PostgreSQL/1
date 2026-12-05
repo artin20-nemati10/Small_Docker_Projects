@@ -1,0 +1,16 @@
+services:
+  postgres:
+    build: .
+    container_name: postgres_db
+
+    ports: 
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init:docker-entrypoint-initdb.d:ro
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+
