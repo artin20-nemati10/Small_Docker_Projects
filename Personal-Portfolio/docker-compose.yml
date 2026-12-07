@@ -1,7 +1,0 @@
-services:
-  personal_portfolio:
-    build: .
-    container_name: personal_portfolio
-    ports:
-      - "8083:80"
-    restart: unless-stopped

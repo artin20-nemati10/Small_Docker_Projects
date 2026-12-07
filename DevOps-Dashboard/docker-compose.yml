@@ -1,7 +1,0 @@
-services:
-  dashboard:
-    build: .
-    container_name: devops_dashboard
-    ports:
-      - "8081:80"
-    restart: unless-stopped
